@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shaik Faseeha | Frontend Developer</title>
+<meta name="description" content="Professional portfolio of Shaik Faseeha, Frontend Developer and Computer Science student.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="ambient ambient-1"></div>
+<div class="ambient ambient-2"></div>
+<div class="mouse-glow" id="mouseGlow"></div>
+
+<header class="header">
+  <a href="#home" class="logo"><span>F</span>aseeha</a>
+  <nav class="navbar" id="navbar">
+    <a href="#home" class="active">Home</a><a href="#about">About</a>
+    <a href="#skills">Skills</a><a href="#projects">Projects</a>
+    <a href="#journey">Journey</a><a href="#contact">Contact</a>
+  </nav>
+  <div class="header-buttons">
+    <button id="themeToggle" class="icon-btn" aria-label="Toggle theme"><i class="fas fa-moon"></i></button>
+    <button id="menuToggle" class="icon-btn menu-btn" aria-label="Open menu"><i class="fas fa-bars"></i></button>
+  </div>
+</header>
+
+<main>
+<section class="section hero" id="home">
+  <div class="hero-content reveal">
+    <p class="hero-intro"><span class="status-dot"></span> Available for opportunities</p>
+    <h1>Hi, I'm <span>Shaik Faseeha</span></h1>
+    <h2>I build <span id="typing"></span></h2>
+    <p class="hero-description">A passionate developer focused on creating modern, responsive and user-friendly digital experiences. I enjoy turning ideas into beautiful and functional websites.</p>
+    <div class="hero-buttons">
+      <a href="#projects" class="btn primary-btn">View My Work <i class="fas fa-arrow-right"></i></a>
+      <a href="#contact" class="btn secondary-btn">Contact Me</a>
+    </div>
+    <div class="social-links">
+      <a href="https://github.com/faseehask4-dotcom" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+      <a href="https://www.linkedin.com/in/shaik-faseeha-463275373" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+      <a href="mailto:faseehask4@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+    </div>
+  </div>
+
+  <div class="hero-visual reveal" id="heroVisual">
+    <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+    <div class="profile-card tilt-card">
+      <div class="profile-top"><span></span><span></span><span></span><b>PORTFOLIO / 2026</b></div>
+      <div class="profile-photo">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSODU7AIT5ynhRjwc8QpgNwG4tzU13zccfU2RcjE8aQdQ&s=10" alt="Shaik Faseeha" onerror="this.style.display='none';this.parentElement.classList.add('photo-fallback')">
+        <div class="fallback-avatar">F</div>
+      </div>
+      <div class="card-bottom"><span><strong>Shaik Faseeha</strong><br>Frontend Developer</span><span class="arrow">↗</span></div>
+    </div>
+    <div class="floating-note note-one">HTML · CSS · JS</div>
+    <div class="floating-note note-two">Build with curiosity ✦</div>
+    <div class="floating-icon icon-html"><i class="fab fa-html5"></i></div>
+    <div class="floating-icon icon-css"><i class="fab fa-css3-alt"></i></div>
+    <div class="floating-icon icon-js"><i class="fab fa-js"></i></div>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="section-heading reveal"><p class="section-label">01 — ABOUT ME</p><h2>Turning ideas into <span>digital experiences.</span></h2></div>
+  <div class="about-grid">
+    <div class="about-text glass-card reveal">
+      <p>I'm <strong>Shaik Faseeha</strong>, a passionate developer who enjoys building clean, responsive and interactive web applications.</p>
+      <p>I love learning new technologies and solving problems through code. My goal is to create websites that are visually appealing, useful and enjoyable to use.</p>
+      <p>Currently, I'm improving my skills in frontend development, JavaScript and modern web technologies while working on real-world projects.</p>
+      <a href="#contact" class="text-link">Let's work together <i class="fas fa-arrow-right"></i></a>
+    </div>
+    <div class="about-stats reveal">
+      <div class="stat-card glass-card"><span class="stat-number">06+</span><span>Technologies</span></div>
+      <div class="stat-card glass-card"><span class="stat-number">06+</span><span>Projects</span></div>
+      <div class="stat-card glass-card"><span class="stat-number">02+</span><span>Internships</span></div>
+      <div class="stat-card glass-card"><span class="stat-number">∞</span><span>Learning</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="skills">
+  <div class="section-heading reveal"><p class="section-label">02 — SKILLS</p><h2>Tools I use to <span>build things.</span></h2></div>
+  <div class="skills-grid">
+    <div class="skill-card glass-card reveal"><div class="skill-icon html-icon"><i class="fab fa-html5"></i></div><h3>HTML5</h3><p>Semantic and accessible web structures.</p><div class="skill-bar"><span style="width:95%"></span></div><small>95%</small></div>
+    <div class="skill-card glass-card reveal"><div class="skill-icon css-icon"><i class="fab fa-css3-alt"></i></div><h3>CSS3</h3><p>Responsive layouts, animations and modern UI.</p><div class="skill-bar"><span style="width:90%"></span></div><small>90%</small></div>
+    <div class="skill-card glass-card reveal"><div class="skill-icon js-icon"><i class="fab fa-js"></i></div><h3>JavaScript</h3><p>Interactive and dynamic web experiences.</p><div class="skill-bar"><span style="width:85%"></span></div><small>85%</small></div>
+    <div class="skill-card glass-card reveal"><div class="skill-icon python-icon"><i class="fab fa-python"></i></div><h3>Python</h3><p>Programming, automation and application development.</p><div class="skill-bar"><span style="width:80%"></span></div><small>80%</small></div>
+    <div class="skill-card glass-card reveal"><div class="skill-icon java-icon"><i class="fab fa-java"></i></div><h3>Java</h3><p>Object-oriented programming and application development.</p><div class="skill-bar"><span style="width:75%"></span></div><small>75%</small></div>
+    <div class="skill-card glass-card reveal"><div class="skill-icon git-icon"><i class="fab fa-github"></i></div><h3>Git & GitHub</h3><p>Version control and project collaboration.</p><div class="skill-bar"><span style="width:80%"></span></div><small>80%</small></div>
+  </div>
+</section>
+
+<section class="section" id="projects">
+  <div class="section-heading reveal"><p class="section-label">03 — PROJECTS</p><h2>Things I've <span>built.</span></h2></div>
+  <div class="projects-grid">
+    <article class="project-card glass-card tilt-card reveal"><div class="project-number">01</div><div class="project-image project-one"><i class="fas fa-list-check"></i><h3>ToDo App</h3></div><div class="project-content"><div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><h3>ToDo List Application</h3><p>A clean task management application where users can add, complete and remove tasks.</p><a href="https://github.com/faseehask4-dotcom/CODSOFT-todoList" class="demo-link">View Project <i class="fas fa-arrow-right"></i></a></div></article>
+    <article class="project-card glass-card tilt-card reveal"><div class="project-number">02</div><div class="project-image project-two"><i class="fas fa-robot"></i><h3>AI Chatbot</h3></div><div class="project-content"><div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><h3>AI Chatbot Assistant</h3><p>An interactive chatbot with quick replies and portfolio-aware assistant responses.</p><a href="https://github.com/faseehask4-dotcom/SLASH-chatbotAi" class="demo-link">Try Demo <i class="fas fa-comments"></i></a></div></article>
+    <article class="project-card glass-card tilt-card reveal"><div class="project-number">03</div><div class="project-image project-three"><i class="fas fa-microphone-lines"></i><h3>Voice Assistant</h3></div><div class="project-content"><div class="project-tags"><span>JavaScript</span><span>Web Speech API</span></div><h3>Voice Assistant</h3><p>A browser voice assistant that listens to commands and responds using speech synthesis.</p><a href="" class="demo-lihttps://github.com/faseehask4-dotcom/SLASH-voiceassistancenk">Try Demo <i class="fas fa-microphone"></i></a></div></article>
+  </div>
+
+  <div id="ai-tools" class="ai-tools-grid">
+    <div class="ai-tool glass-card reveal">
+      <div class="tool-heading"><i class="fas fa-robot"></i><div><h3>Faseeha AI Chatbot</h3><p>Ask about skills, projects or internships.</p></div></div>
+      <div class="chat-window" id="chatWindow"><div class="chat-message bot">Hi! I'm Faseeha's portfolio assistant. Ask me anything about the portfolio.</div></div>
+      <div class="quick-actions"><button data-question="What are your skills?">Skills</button><button data-question="Tell me about your projects.">Projects</button><button data-question="Tell me about your internships.">Internships</button></div>
+      <form class="chat-form" id="chatForm"><input id="chatInput" placeholder="Ask something..." autocomplete="off"><button aria-label="Send"><i class="fas fa-paper-plane"></i></button></form>
+    </div>
+    <div class="ai-tool glass-card reveal" id="voice-assistant">
+      <div class="tool-heading"><i class="fas fa-microphone-lines"></i><div><h3>Voice Assistant</h3><p>Use your browser microphone.</p></div></div>
+      <div class="voice-orb" id="voiceOrb"><i class="fas fa-microphone"></i></div>
+      <p class="voice-status" id="voiceStatus">Press Start Listening and speak.</p>
+      <div class="voice-actions"><button class="btn primary-btn" type="button" id="voiceStart"><i class="fas fa-microphone"></i> Start Listening</button><button class="btn secondary-btn" type="button" id="voiceStop"><i class="fas fa-stop"></i> Stop</button></div>
+      <p class="voice-hint">Try: “What are your skills?”</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="journey">
+  <div class="section-heading reveal"><p class="section-label">04 — JOURNEY</p><h2>My learning <span>journey.</span></h2></div>
+  <div class="timeline">
+    <div class="timeline-item reveal"><div class="timeline-dot"></div><div class="timeline-content glass-card"><span>2026</span><h3>Frontend Developer Intern</h3><h4>ShadowFox</h4><p>Working on frontend development tasks and responsive web experiences.</p></div></div>
+    <div class="timeline-item reveal"><div class="timeline-dot"></div><div class="timeline-content glass-card"><span>2026</span><h3>Python Intern</h3><h4>Slash Mark IT Solutions</h4><p>Completed Python projects and technical assessments while gaining practical programming experience.</p></div></div>
+    <div class="timeline-item reveal"><div class="timeline-dot"></div><div class="timeline-content glass-card"><span>2026</span><h3>AI & Data Science Learning</h3><h4>IBM & Infosys</h4><p>Completed learning programs covering Artificial Intelligence, Data Science and AI solution design.</p></div></div>
+  </div>
+</section>
+
+<section class="section contact" id="contact">
+  <div class="section-heading reveal"><p class="section-label">05 — CONTACT</p><h2>Let's create something <span>amazing.</span></h2><p>Have an idea, opportunity or project? Send me a message.</p></div>
+  <div class="contact-container">
+    <div class="contact-info glass-card reveal"><h3>Let's talk</h3><p>I'm always open to discussing new projects, internships, collaborations and opportunities.</p>
+      <div class="contact-item"><i class="fas fa-envelope"></i><div><span>Email</span><a href="mailto:faseehask4@gmail.com">faseehask4@gmail.com</a></div></div>
+      <div class="contact-item"><i class="fab fa-linkedin-in"></i><div><span>LinkedIn</span><a href="https://www.linkedin.com/in/shaik-faseeha-463275373" target="_blank">Connect with me</a></div></div>
+      <div class="contact-item"><i class="fab fa-github"></i><div><span>GitHub</span><a href="https://github.com/faseehask4-dotcom" target="_blank">View my projects</a></div></div>
+    </div>
+    <form class="contact-form glass-card reveal" id="contactForm">
+      <label>Your Name<input id="name" required placeholder="Enter your name"></label><small id="nameError"></small>
+      <label>Your Email<input id="email" type="email" required placeholder="Enter your email"></label><small id="emailError"></small>
+      <label>Message<textarea id="message" rows="6" required placeholder="Write your message..."></textarea></label><small id="messageError"></small>
+      <button class="btn primary-btn" type="submit">Send Message <i class="fas fa-paper-plane"></i></button><p id="formMessage"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="footer"><a href="#home" class="logo"><span>F</span>aseeha</a><p>Designed & built by Shaik Faseeha</p><div class="footer-social"><a href="https://github.com/faseehask4-dotcom"><i class="fab fa-github"></i></a><a href="https://www.linkedin.com/in/shaik-faseeha-463275373"><i class="fab fa-linkedin-in"></i></a><a href="mailto:faseehask4@gmail.com"><i class="fas fa-envelope"></i></a></div><small>© 2026 Shaik Faseeha. All rights reserved.</small></footer>
+<button class="back-top" id="backTop"><i class="fas fa-arrow-up"></i></button>
+<script src="script.js"></script>
+</body>
+</html>
