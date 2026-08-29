@@ -1,28 +1,38 @@
-# Shaik Faseeha Portfolio
+# 🌟 My Portfolio
 
-Aesthetic responsive frontend portfolio with:
-- Purple/cyan glassmorphism design
-- No dotted/star background
-- Mouse pointer glow and 3D card movement
-- AI-style portfolio chatbot
-- Browser voice assistant using Web Speech API
-- Skills, projects, internships, journey and contact sections
-- Dark/light theme
-- Responsive mobile navigation
+Welcome to my personal portfolio website!  
+This portfolio showcases my skills, projects, education, and achievements.
 
-## Add the Rawpixel profile photo
+## 👩‍💻 About Me
 
-The portfolio card is prepared for:
-`images/profile.jpg`
+Hello! I'm **Faseeha Shaik**, a passionate Computer Science student interested in technology, software development, and creating innovative solutions.
 
-Download a permitted low-resolution image from Rawpixel and save it with exactly that filename.
+I enjoy learning new technologies, building projects, and improving my programming skills.
 
-Rawpixel source used for the requested style:
-https://www.rawpixel.com/image/16796666/indian-business-woman-professional-portrait-clothing
+## 🚀 Features
 
-Rawpixel's page states that this image is free for personal and business use. Check the current license before publishing.
+- Responsive and modern design
+- About Me section
+- Skills showcase
+- Projects section
+- Education details
+- Contact information
+- User-friendly interface
 
-## Run
-Open the folder in VS Code and use Live Server on `index.html`.
+## 🛠️ Technologies Used
 
-Voice recognition works best in Chrome/Chromium.
+- HTML5
+- CSS3
+- JavaScript
+- Git & GitHub
+
+## 📂 Project Structure
+
+```text
+portfolio/
+│
+├── index.html
+├── style.css
+├── script.js
+├── images/
+└── README.md
